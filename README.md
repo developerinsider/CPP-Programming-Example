@@ -6,7 +6,7 @@
 ```
 # C++ Programming Examples
 
-83 small C++ programs for beginners, from Hello World to Tic Tac Toe. If you are new to the language, start with the [C++ tutorials on developerinsider.co](https://developerinsider.co/cpp-inshort-insider/). All of them were compiled and run with a modern compiler, and 77 also in Turbo C++ 3.0.
+83 small C++ programs for beginners, from Hello World to Tic Tac Toe. Each one is explained in simple words on [developerinsider.co](https://developerinsider.co/cpp-programming-language-example-by-topics/). All of them were compiled and run with a modern compiler, and 77 also in Turbo C++ 3.0.
 
 | Topic | Programs |
 |---|---|
