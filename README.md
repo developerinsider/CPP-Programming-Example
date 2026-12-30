@@ -26,6 +26,10 @@
 | [Today's C++](Modern/README.md) | 6 |
 | [Small projects](Projects/README.md) | 4 |
 
+## All programs as a PDF
+
+[cpp-programs-with-output.pdf](cpp-programs-with-output.pdf) is a free book with all 83 examples of the website and their real output: 96 pages, ready to print, with a table of contents. It prints 77 programs in their version for Turbo C++, and page 2 shows how to change them for a modern compiler. [About the book](https://developerinsider.co/cpp-programs-pdf/)
+
 ## Run a program
 
 - **On your computer:** you need a [free C++ compiler](https://developerinsider.co/cpp-download-for-windows/). With GCC or Clang, type this in the folder of the repository:
