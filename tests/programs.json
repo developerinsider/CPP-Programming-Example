@@ -81,5 +81,16 @@
   "Projects/bank-account.cpp": {"turbo": "BANK", "show": [{"type": ["1", "500", "2", "120", "2", "900", "3", "0"]}]},
   "Projects/shopping-bill.cpp": {"turbo": "BILL", "show": [{"type": ["2", "49.5 3", "120 1"]}]},
   "Projects/guess-my-number.cpp": {"turbo": "GUESS", "show": [{"type": ["h", "l", "h", "l", "l", "c"]}]},
-  "Projects/tic-tac-toe.cpp": {"turbo": "TICTAC", "show": [{"type": ["5", "1", "3", "2", "7"]}]}
+  "Projects/tic-tac-toe.cpp": {"turbo": "TICTAC", "show": [{"type": ["5", "1", "3", "2", "7"]}]},
+  "Functions/inline-function.cpp": {"turbo": "INLINE", "show": [{"type": ["4"]}]},
+  "Basics/type-casting.cpp": {"turbo": "CAST", "show": [{}]},
+  "Basics/manipulators.cpp": {"turbo": "MANIPUL", "show": [{}]},
+  "Basics/scope-resolution.cpp": {"turbo": "SCOPE", "show": [{}]},
+  "Inheritance/multilevel-inheritance.cpp": {"turbo": "MULTILEV", "show": [{}]},
+  "Inheritance/hierarchical-inheritance.cpp": {"turbo": "HIERARCH", "show": [{"type": ["6 4"]}]},
+  "Inheritance/virtual-base-class.cpp": {"turbo": "VIRTBASE", "show": [{}]},
+  "Pointers/pointer-to-object.cpp": {"turbo": "PTROBJ", "show": [{}]},
+  "Classes/unary-operator-overloading.cpp": {"turbo": "UNARY", "show": [{}]},
+  "Files/binary-file-records.cpp": {"turbo": "BINFILE", "show": [{"type": ["3", "Asha 91.5", "Ravi 64", "Meera 78.5", "2"]}]},
+  "Classes/matrix-class.cpp": {"turbo": "MATCLASS", "show": [{"type": ["1 2 3 4", "5 6 7 8"]}]}
 }
